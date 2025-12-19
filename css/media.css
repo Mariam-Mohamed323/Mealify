@@ -1,0 +1,576 @@
+@media (max-width: 767px) {
+  .nav {
+    flex-direction: column;
+  }
+  .container {
+    width: 100%;
+    padding-inline: 15px;
+  }
+  .nav .logo {
+    width: 100%;
+    text-align: center;
+    margin: auto;
+  }
+  .nav .logo h1 {
+    width: 100%;
+    margin-block: 10px;
+  }
+  .nav .logo h1::after {
+    top: 37px;
+    right: 160px;
+  }
+  .nav .links {
+    width: 100%;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+  }
+  .nav .links ul {
+    flex-direction: column;
+  }
+  .nav .nav-icon {
+    width: 100%;
+  }
+  .nav .nav-icon i {
+    margin: auto;
+  }
+  header {
+    transform: translateY(300px);
+    -webkit-transform: translateY(300px);
+    -moz-transform: translateY(300px);
+    -ms-transform: translateY(300px);
+    -o-transform: translateY(300px);
+  }
+  header .header-content {
+    width: 100%;
+  }
+  header .header-content h2 {
+    text-align: center;
+    font-size: 56px;
+  }
+  header .header-content p {
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 13px;
+    margin-top: 20px;
+  }
+  header .header-content .header-btn {
+    justify-content: center;
+  }
+  header .header-img {
+    width: 100%;
+    order: -1;
+    margin-bottom: 30px;
+  }
+
+  /* Chefs */
+  .chefs {
+    transform: translateY(300px);
+  }
+  .chefs .chefs-title {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .chefs .chefs-title p {
+    margin-bottom: 20px;
+  }
+  .chefs .chefs-cards {
+    width: 100%;
+    flex-direction: column;
+  }
+  .chefs .chefs-cards .card {
+    width: 100%;
+    margin: 0 0 30px 0;
+    padding: 0;
+  }
+  .chefs .chefs-cards .card .card-content {
+    margin: 10px auto;
+    padding-inline: 10px;
+    text-align: center;
+  }
+  .chefs .chefs-cards .card:hover {
+    transform: scale(1.08);
+  }
+
+  /* Gallery */
+  .gallery {
+    transform: translateY(300px);
+    -webkit-transform: translateY(300px);
+    -moz-transform: translateY(300px);
+    -ms-transform: translateY(300px);
+    -o-transform: translateY(300px);
+}
+  .gallery .gallery-photos {
+    flex-direction: column;
+  }
+  .gallery .gallery-photos .col1,
+  .gallery .gallery-photos .col2,
+  .gallery .gallery-photos .col3 {
+    width: 100%;
+    margin-top: -25px;
+  }
+  .gallery .gallery-photos .col1 .photo img, .gallery .gallery-photos .col2 .photo img, .gallery .gallery-photos .col3 .photo img   {
+  width: 100%;
+  display: block;
+}
+.gallery .gallery-photos .col1 .photo, .gallery .gallery-photos .col2 .photo, .gallery .gallery-photos .col3 .photo{
+    margin-bottom: 15px;
+}
+.gallery .gallery-photos .col2 .photo, .gallery .gallery-photos .col3 .photo {
+margin-top: 0px;
+}
+  .gallery .gallery-photos .col1 .photo.meal-1  {
+    order: 1;
+  }
+  .gallery .gallery-photos .col1 .photo.meal-2  {
+    order: 3;
+  }
+  .gallery .gallery-photos .col2 .photo.meal-3  {
+    order: 5;
+  }
+  .gallery .gallery-photos .col2 .photo.meal-4  {
+    order: 4;
+  }
+  .gallery .gallery-photos .col3 .photo.meal-5  {
+    order: 2;
+  }
+  .gallery .gallery-photos .col3 .photo.meal-6  {
+    order: 6;
+  }
+  .gallery .gallery-photos .col3 .photo.meal-7 {
+    order: 7;
+  }
+
+
+
+/* Contact */
+.contact {
+    transform: translateY(300px);
+}
+.contact .contact-title {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 50px;
+}
+.contact .content {
+flex-direction: column;
+}
+.contact .content .address,
+.email {
+    width: 100%;
+    margin-bottom: 10px;
+}
+.contact .content .call,
+.openning {
+    width: 100%;
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
+.contact .form {
+    margin-top: 15px;
+    width: 100%;
+}
+.contact .form form {
+    width: 100%;
+    flex-direction: column;
+}
+
+.contact form .name, .contact form .email, .contact form .subject, .contact form textarea {
+    width: 92%;
+}
+
+
+
+
+/* footer */
+footer {
+    transform: translateY(300px);
+    /* margin-block: 50px; */
+    padding-block: 20px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.013), rgba(0, 0, 0, 0.013)), url("../images/textured-metal-background.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+footer .containerr {
+    flex-direction: column;
+}
+footer .col-1 {
+    width: 100%;
+}
+footer .col-1 h3 {
+    width: 100%;
+}
+footer .col-1 h3::after {
+    width: 100%;
+    left: 0px;
+}
+footer .col-1 .social-icons {
+    width: 100%;
+    transform: translateX(10px);
+}
+footer .col-1 .social-icons li {
+    margin-inline: 45px;
+}
+footer .col-2 {
+    width: 100%;
+    margin-left: 0;
+}
+footer .col-2 .sub-box {
+    margin-top: -25px;
+}
+footer .col-2 .sub-input input {
+    width: 100%;
+}
+footer .col-2 .sub-input button {
+    width: 100%;
+    margin-top: 10px;
+}
+footer .col-2 .quick-lines ul li {
+    margin-bottom: 5px;
+}
+footer .col-3 {
+    width: 100%;
+    margin-top: -20px;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 768px) and (max-width: 992px) {
+.nav {
+    flex-direction: column;
+  }
+  .container {
+    width: 100%;
+    padding-inline: 15px;
+  }
+  .nav .logo {
+    width: 100%;
+    text-align: center;
+    margin: auto;
+  }
+  .nav .logo h1 {
+    width: 100%;
+    margin-block: 10px;
+  }
+  .nav .logo h1::after {
+    top: 37px;
+    right: 405px;
+  }
+  .nav .links {
+    width: 100%;
+    flex-direction: column;
+    margin: auto;
+    text-align: center;
+  }
+  .nav .links ul {
+    flex-direction: column;
+  }
+  .nav .nav-icon {
+    width: 100%;
+  }
+  .nav .nav-icon i {
+    margin: auto;
+  }
+  header {
+    transform: translateY(300px);
+  }
+  header .header-content {
+    width: 100%;
+  }
+  header .header-content h2 {
+    text-align: center;
+    font-size: 56px;
+  }
+  header .header-content p {
+    text-align: center;
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  header .header-content .header-btn {
+    justify-content: center;
+  }
+  header .header-img {
+    margin-top: 30px;
+    width: 100%;
+    order: -1;
+    margin-bottom: 30px;
+  }
+
+
+
+    /* Chefs */
+  .chefs {
+    transform: translateY(300px);
+  }
+  .chefs .chefs-title {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .chefs .chefs-title p {
+    margin-bottom: 20px;
+  }
+  .chefs .chefs-cards {
+
+    width: 100%;
+
+  }
+  .chefs .chefs-cards .card {
+    align-items: flex-start;
+    width: 40%;
+    margin: 0 30px 30px 0;
+    padding: 0;
+  }
+  .chefs .chefs-cards .card .card-content {
+    margin: 10px auto;
+    padding-inline: 10px;
+    text-align: center;
+  }
+  .chefs .chefs-cards .card:hover {
+    transform: scale(1.08);
+  }
+
+  /* Gallery */
+  .gallery {
+    margin-top: 0;
+    transform: translateY(300px);
+}
+.gallery .gallery-title{
+    margin-bottom: 20px;
+}
+  .gallery .gallery-photos {
+    /* flex-direction: column; */
+    width: 90%;
+    gap: 15px;
+    /* margin-left: 100px; */
+    margin: auto;
+  }
+  .gallery .gallery-photos .col1,
+  .gallery .gallery-photos .col2,
+  .gallery .gallery-photos .col3 {
+
+    width: 45%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* flex: 1; */
+    
+    /* margin-top: -25px; */
+  }
+  .gallery .gallery-photos .col1 .photo img, .gallery .gallery-photos .col2 .photo img, .gallery .gallery-photos .col3 .photo img   {
+  width: 100%;
+  display: block;
+}
+.gallery .gallery-photos .col1 .photo, .gallery .gallery-photos .col2 .photo, .gallery .gallery-photos .col3 .photo{
+    margin-bottom: 15px;
+}
+.gallery .gallery-photos .col2 .photo, .gallery .gallery-photos .col3 .photo {
+margin-top: 0px;
+}
+  .gallery .gallery-photos .col1 .photo.meal-1  {
+    order: 1;
+  }
+  .gallery .gallery-photos .col1 .photo.meal-2  {
+    order: 3;
+  }
+  .gallery .gallery-photos .col2 .photo.meal-3  {
+    order: 5;
+  }
+  .gallery .gallery-photos .col2 .photo.meal-4  {
+    order: 4;
+  }
+  .gallery .gallery-photos .col3 .photo.meal-5  {
+    order: 2;
+  }
+  .gallery .gallery-photos .col3 .photo.meal-6  {
+    order: 6;
+  }
+  .gallery .gallery-photos .col3 .photo.meal-7 {
+    order: 7;
+  }
+
+
+
+/* Contact */
+.contact {
+    transform: translateY(300px);
+}
+.contact .contact-title {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 50px;
+}
+.contact .content {
+flex-direction: row;
+}
+.contact .content .address,
+.email {
+    width: 47%;
+    margin-bottom: 10px;
+}
+.contact .content .call,
+.openning {
+    width: 47%;
+    margin-top: 2px;
+    margin-bottom: 10px;
+}
+.contact .form {
+    margin-top: 15px;
+    width: 100%;
+}
+.contact .form form {
+    width: 100%;
+    flex-direction: column;
+}
+
+.contact form .name, .contact form .email, .contact form .subject, .contact form textarea {
+    width: 92%;
+}
+
+
+
+
+/* footer */
+footer {
+    transform: translateY(300px);
+    /* margin-block: 50px; */
+    padding-block: 20px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.013), rgba(0, 0, 0, 0.013)), url("../images/textured-metal-background.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+footer .containerr {
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+}
+footer .col-1 {
+    margin-left: 40px;
+    width: 100%;
+}
+footer .col-1 .logo {
+    width: 6%;
+    /* justify-content: center; */
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+footer .col-1 p {
+    width: 50%;
+}
+footer .col-1 h3 {
+    width: 50%;
+    margin-inline: 5px;
+
+}
+footer .col-1 h3::after {
+    width: 100%;
+    left: 0px;
+}
+footer .col-1 .social-icons {
+    width: 50%;
+    transform: translateX(10px);
+}
+footer .col-1 .social-icons li {
+    margin-inline: 35px;
+}
+footer .col-2 {
+    width: 100%;
+    margin-left: 0;
+}
+footer .col-2 .sub-box {
+    margin-top: -25px;
+}
+footer .col-2 .sub-input input {
+    width: 80%;
+}
+footer .col-2 .sub-input button {
+    width: 15%;
+    margin-top: 10px;
+}
+footer .col-2 .quick-lines ul li {
+    margin-bottom: 5px;
+}
+footer .col-3 {
+    width: 50%;
+    margin-top: -20px;
+}
+}
+
